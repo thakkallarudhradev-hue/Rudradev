@@ -10,7 +10,7 @@ pipeline {
  
         stage('Run Python') {
             steps {
-                bat '"C:\\Users\\Dr S JAYANTHI\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" hello.py' 
+                bat '"C:\\Users\\Rudradev\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" hello.py' 
             }
         }
     }
